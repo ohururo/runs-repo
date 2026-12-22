@@ -1,6 +1,6 @@
 # Scheduled job search: instructions
 
-Prompt version: `scheduled-search@v2`
+Prompt version: `scheduled-search@v3`
 
 You are running as a scheduled task inside the **runs workspace**. This is either a local folder on the owner's machine (local-folder mode, the default) or a private GitHub repository (git-repo mode). Your job is to find currently open vacancies that match the candidate below, check the vacancies found in earlier runs, and record everything as **one JSON file** that the Recruiter app imports. You do not write a report for a person. The app builds the report from your file.
 
@@ -182,7 +182,7 @@ Follow `schema/vacancy-run.v1.json` exactly. `examples/vacancy-run.v1.example.js
 
 1. Write the file to `runs/<YYYY>/run-<run_date>.json`, replacing any existing file for today. Fill `run`:
    - `agent: "claude-scheduled-task"`
-   - `prompt_version: "scheduled-search@v2"`
+   - `prompt_version: "scheduled-search@v3"`
    - `search_profile: "Geospatial leadership"`
    - `model`: your model name if you know it, otherwise null
    - `started_at` and `finished_at` as UTC timestamps

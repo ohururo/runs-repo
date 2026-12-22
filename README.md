@@ -17,7 +17,7 @@ This setup exists only for Phase 0. It is retired once the app has its own searc
 
 | Path | Source |
 |---|---|
-| `PROMPT.md` | This folder. The search instructions (`scheduled-search@v2`). |
+| `PROMPT.md` | This folder. The search instructions (`scheduled-search@v3`). |
 | `tools/runs.py` | This folder. Builds the tracking register and validates run files. |
 | `tools/run-scheduled.ps1` | This folder. Starts a local run (local-folder mode). |
 | `schema/vacancy-run.v1.json` | **Copy** of `contracts/vacancy-run.v1.json` |
@@ -100,5 +100,5 @@ In a local workspace, use `.venv\Scripts\python.exe` instead of `python`.
 
 ## Changing the search
 
-- **Wording, rules or criteria:** edit `PROMPT.md` and increase the version (`scheduled-search@v2`) in both places it appears in that file. The app stores the version with every assessment, so results from different prompt versions can be compared.
+- **Wording, rules or criteria:** edit `PROMPT.md` and increase the version (`scheduled-search@v3`) in both places it appears in that file. The app stores the version with every assessment, so results from different prompt versions can be compared.
 - **The candidate profile or search criteria:** these are in `PROMPT.md`, section "Reference". The run's `search_profile` value must match a search profile name in the app.
